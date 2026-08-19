@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <libros>
+        <libro titulo="Cien anos de soledad" autor="Gabriel Garcia Marquez" año="1967" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="1984" autor="George Orwell" año="1949" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="El gran Gatsby" autor="F. Scott Fitzgerald" año="1925" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="Matar a un ruiseñor" autor="Harper Lee" año="1960" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="Orgullo y prejuicio" autor="Jane Austen" año="1813" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="El señor de los anillos" autor="J.R.R. Tolkien" año="1954" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="Crimen y castigo" autor="Fiódor Dostoyevski" año="1866" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="Don Quijote de la Mancha" autor="Miguel de Cervantes" año="1605" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="La Odisea" autor="Homero" año="-800" /><!--Ponemos los datos del libro y cerramos el libro-->
+        <libro titulo="El Principito" autor="Antoine de Saint-Exupéry" año="1943" /><!--Ponemos los datos del libro y cerramos el libro-->
+    </libros><!--cerramos libros-->

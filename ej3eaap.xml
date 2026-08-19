@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<empleados>
+    <empleado>
+        <nombre>Elias</nombre> <!-- Nombre -->
+        <apellido>Alvarado</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>Ventas</departamento> <!-- Área -->
+        <cargo>Ejecutivo de ventas</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Abigail</nombre> <!-- Nombre -->
+        <apellido>de Leon</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>Ventas</departamento> <!-- Área -->
+        <cargo>Directora de ventas</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Jose</nombre> <!-- Nombre -->
+        <apellido>Cabrera</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>Contabilidad</departamento> <!-- Área -->
+        <cargo>Director Contable</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Marvin</nombre> <!-- Nombre -->
+        <apellido>Cano</apellido> <!-- Apellido -->
+        <edad>18</edad> <!-- Edad -->
+        <departamento>IT</departamento> <!-- Área -->
+        <cargo>Director Full Stack</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Angel</nombre> <!-- Nombre -->
+        <apellido>Alvarez</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>IT</departamento> <!-- Área -->
+        <cargo>Encargado de reparaciones</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Chiskeik</nombre> <!-- Nombre -->
+        <apellido>Juarez</apellido> <!-- Apellido -->
+        <edad>18</edad> <!-- Edad -->
+        <departamento>Contabilidad</departamento> <!-- Área -->
+        <cargo>Director Ejecutivo</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Mark</nombre> <!-- Nombre -->
+        <apellido>Galindo</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>Marketing</departamento> <!-- Área -->
+        <cargo>Ejecutivo de Marketing</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Cuñado</nombre> <!-- Nombre -->
+        <apellido>Axpuac</apellido> <!-- Apellido -->
+        <edad>18</edad> <!-- Edad -->
+        <departamento>Ventas</departamento> <!-- Área -->
+        <cargo>Administrador de ventas</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Edder</nombre> <!-- Nombre -->
+        <apellido>Baten</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>IT</departamento> <!-- Área -->
+        <cargo>Desarrollo de backend</cargo> <!-- Puesto -->
+    </empleado>
+
+    <empleado>
+        <nombre>Diego Moppet</nombre> <!-- Nombre -->
+        <apellido>de Leslie</apellido> <!-- Apellido -->
+        <edad>17</edad> <!-- Edad -->
+        <departamento>Marketing</departamento> <!-- Área -->
+        <cargo>Desarrollo de publicidad</cargo> <!-- Puesto -->
+    </empleado><!--cerramos el empleado-->
+
+</empleados><!--cerramos empleados-->

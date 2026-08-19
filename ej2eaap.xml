@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?> <!-- Tipo de archivo -->
+
+<catalogo> <!-- empieza del catalogo -->
+
+    <producto> <!-- Producto 1 -->
+        <nombre>Smartphone XYZ</nombre> <!-- Nombre -->
+        <descripcion>Un smartphone de última generación con pantalla AMOLED y cámara de alta resolución.</descripcion> <!-- Descripción -->
+        <precio>699.99</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Pantalla AMOLED de 6.5 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica>Cámara trasera de 48 MP</caracteristica> <!-- Camara -->
+            <caracteristica>Procesador Octa-core</caracteristica> <!-- Procesador -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 2 -->
+        <nombre>Portátil Mac</nombre> <!-- Nombre -->
+        <descripcion>Un portátil ligero y potente, ideal para trabajo y entretenimiento.</descripcion> <!-- Descripción -->
+        <precio>999.99</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Pantalla Full HD de 15.6 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica>16 GB de RAM</caracteristica> <!-- Memoria -->
+            <caracteristica>512 GB SSD</caracteristica> <!-- Almacenamiento -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 3 -->
+        <nombre>Microondas</nombre> <!-- Nombre -->
+        <descripcion>Un microondas de alta potencia</descripcion> <!-- Descripción -->
+        <precio>89.99</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Potencia de 2100 w</caracteristica> <!-- Potencia -->
+            <caracteristica>Tamaño de 80 cm</caracteristica> <!-- Tamaño -->
+            <caracteristica>Tiempo máximo de cocción de 30 minutos</caracteristica> <!-- Tiempo -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 4 -->
+        <nombre>Celular Multi P9134-Up </nombre> <!-- Nombre -->
+        <descripcion>Un telefono de ultima generacion con IA integrada</descripcion> <!-- Descripción -->
+        <precio>2000.00</precio> <!-- Precio -->
+        <caracteristica> <!-- Características -->
+            <caracteristica>Pantalla de 202020 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica>Camara frontal de 209348 pixeles</caracteristica> <!-- Cámara frontal -->
+            <caracteristica>Camara trasera de 209348 pixeles</caracteristica> <!-- Cámara trasera -->
+        </caracteristica>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 5 -->
+        <nombre>Samsung 5J</nombre> <!-- Nombre -->
+        <descripcion>Un telefono de baja gama</descripcion> <!-- Descripción -->
+        <precio>150.00</precio> <!-- Precio -->
+        <caracteristica> <!-- Características -->
+            <caracteristica>Pantalla de 5 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica>Camara frontal de 2 pixeles</caracteristica> <!-- Cámara frontal -->
+            <caracteristica>Camara trasera de 5 pixeles</caracteristica> <!-- Cámara trasera -->
+        </caracteristica>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 6 -->
+        <nombre>Impresora HP</nombre> <!-- Nombre -->
+        <descripcion>Una impresora de inyeccion laser</descripcion> <!-- Descripción -->
+        <precio>300.00</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica> Velocidad de impresion ultrarrápida</caracteristica> <!-- Velocidad -->
+            <caracteristica> Calidad de impresión profesional</caracteristica> <!-- Calidad -->
+            <caracteristica> Conectividad inalámbrica y por cable</caracteristica> <!-- Conexión -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 7 -->
+        <nombre>PlayStation 5</nombre> <!-- Nombre -->
+        <descripcion>Una consola de videojuegos de última generación con gráficos impresionantes y tiempos de carga rápidos.</descripcion> <!-- Descripción -->
+        <precio>499.99</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Procesador de ultima generacion</caracteristica> <!-- Procesador -->
+            <caracteristica>Almacenamiento SSD de alta velocidad</caracteristica> <!-- Almacenamiento -->
+            <caracteristica>Compatibilidad con juegos de realidad virtual</caracteristica> <!-- Realidad virtual -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 8 -->
+        <nombre>Xbox Series X</nombre> <!-- Nombre -->
+        <descripcion>Una consola de videojuegos de última generación con gráficos impresionantes y tiempos de carga rápidos.</descripcion> <!-- Descripción -->
+        <precio>499.99</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Procesador de ultima generacion</caracteristica> <!-- Procesador -->
+            <caracteristica>Almacenamiento SSD de alta velocidad</caracteristica> <!-- Almacenamiento -->
+            <caracteristica>Compatibilidad con juegos de realidad virtual</caracteristica> <!-- Realidad virtual -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 9 -->
+        <nombre>Televisor OLED 4K</nombre> <!-- Nombre -->
+        <descripcion>Un televisor de alta definición con tecnología OLED para colores más vivos y negros más profundos</descripcion> <!-- Descripción -->
+        <precio>1200.00</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Pantalla OLED de 4K</caracteristica> <!-- Pantalla -->
+            <caracteristica>Procesador 4K</caracteristica> <!-- Procesador -->
+            <caracteristica>Compatibilidad con streaming</caracteristica> <!-- Streaming -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+    <producto> <!-- Producto 10 -->
+        <nombre>Tablet iPad</nombre> <!-- Nombre -->
+        <descripcion>Una tablet de última generación con pantalla Retina y procesador A14 Bionic</descripcion> <!-- Descripción -->
+        <precio>799.99</precio> <!-- Precio -->
+        <caracteristicas> <!-- Características -->
+            <caracteristica>Pantalla Retina de 12.9 pulgadas</caracteristica> <!-- Pantalla -->
+            <caracteristica>Procesador A140 Bionic</caracteristica> <!-- Procesador -->
+            <caracteristica>Compatibilidad con Apple Pencil</caracteristica> <!-- Accesorio -->
+        </caracteristicas>
+    </producto><!--cerramos producto-->
+
+</catalogo> <!-- Fin del catálogo -->
